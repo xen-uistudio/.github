@@ -4,7 +4,7 @@
 
 | Game / Spiel | Original | Project / Projekt |
 |---|---|---|
-| Syndicate Wars | Bullfrog, 1996 | coming soon / folgt |
+| Syndicate Wars | Bullfrog, 1996 | [SyndicateRedux](https://github.com/xen-uistudio/SyndicateRedux) |
 | Future Cop: L.A.P.D. | Electronic Arts, 1998 | [PrecinctRedux](https://github.com/xen-uistudio/PrecinctRedux) |
 | G-Police | Psygnosis, 1997 | [CallistoRedux](https://github.com/xen-uistudio/CallistoRedux) |
 
